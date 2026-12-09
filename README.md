@@ -17,6 +17,12 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.hudrange · v0.1.2
 
 把《蓝色星原》里特殊奇波（异色 / 闪光 / 星彩）的主屏提示距离从游戏的 35 米扩大到可配置范围。
 
+## 游戏内示例
+
+![特殊奇波距离提示游戏内示例一](images/range-example.png)
+
+![特殊奇波距离提示游戏内示例二](images/range-example2.png)
+
 ## 原理
 
 游戏的 `Lens.Gameplay.Modules.Azur.WorldHud.SpecialMonsterHudManager` 用两个平方距离字段决定提示状态：
