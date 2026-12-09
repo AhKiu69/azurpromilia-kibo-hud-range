@@ -47,6 +47,11 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.hudrange · v0.1.2
 2. [下载 kibo.hudrange-0.1.2.zip](https://github.com/AhKiu69/azurpromilia-kibo-hud-range/releases/download/v0.1.2/kibo.hudrange-0.1.2.zip)。
 3. 在 AzurLua 管理器选择「导入 Lua 模组」，导入 ZIP 后启用模组。
 
+## 相关模组
+
+- [奇波图鉴捕获进度](https://github.com/AhKiu69/azurpromilia-kibo-capture-book) — 标出附近捕获未满 5 次的可捕捉奇波，显示各物种的捕获进度和距离。
+- [宝箱距离提示](https://github.com/AhKiu69/azurpromilia-treasure-chest-hud) — 在大世界显示已知且尚未完成的宝箱，标出方向和距离。
+
 ## 致谢
 
 加载器 AzurLua 由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
