@@ -11,9 +11,9 @@
 >
 > Unofficial community mod. Use at your own risk. [完整免责声明 / Full disclaimer](DISCLAIMER.md)
 
-**[直接下载模组 ZIP · v0.1.2](https://github.com/AhKiu69/azurpromilia-kibo-hud-range/releases/download/v0.1.2/kibo.hudrange-0.1.2.zip)**
+**[直接下载模组 ZIP · v0.1.3](https://github.com/AhKiu69/azurpromilia-kibo-hud-range/releases/download/v0.1.3/kibo.hudrange-0.1.3.zip)**
 
-AzurLua mod for Azur Promilia (蓝色星原) · kibo.hudrange · v0.1.2
+AzurLua mod for Azur Promilia (蓝色星原) · kibo.hudrange · v0.1.3
 
 把《蓝色星原》里特殊奇波（异色 / 闪光 / 星彩）的主屏提示距离从游戏的 35 米扩大到可配置范围。
 
@@ -50,7 +50,7 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.hudrange · v0.1.2
 ## 安装
 
 1. 从 [horizon8964 的 AzurLua Releases](https://github.com/horizon8964/AzurLua/releases) 安装加载器。
-2. [下载 kibo.hudrange-0.1.2.zip](https://github.com/AhKiu69/azurpromilia-kibo-hud-range/releases/download/v0.1.2/kibo.hudrange-0.1.2.zip)。
+2. [下载 kibo.hudrange-0.1.3.zip](https://github.com/AhKiu69/azurpromilia-kibo-hud-range/releases/download/v0.1.3/kibo.hudrange-0.1.3.zip)。
 3. 在 AzurLua 管理器选择「导入 Lua 模组」，导入 ZIP 后启用模组。
 
 ## 相关模组
@@ -61,3 +61,7 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.hudrange · v0.1.2
 ## 致谢
 
 加载器 AzurLua 由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
+
+## 许可
+
+自 v0.1.3 起，本模组采用 [PolyForm Noncommercial 1.0.0](LICENSE)。个人娱乐、学习及其他符合许可的非商业用途可使用、修改和分享。分发时请保留许可条款或其链接，并附上 [版权声明](NOTICE.txt)。商业销售需另行取得授权。此前已按 MIT 发布的副本继续适用其原许可。
